@@ -3,7 +3,7 @@
 
 package:
   name: r-pbdzmq
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 60154f66db9378655d7c39c8c2e02e74ac6bd801a9aac1bc73003c7eeeb23223
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
